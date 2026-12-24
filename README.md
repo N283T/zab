@@ -1,5 +1,7 @@
 # zab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599963.svg)](https://doi.org/10.5281/zenodo.25599963)
+
 Pure-Zig 0.17.1 **antibody & nanobody numbering, CDR/paratope annotation, and developability QC engine** with zero runtime dependencies (no HMMER, no Python).
 
 Built on [`zbiokit-commons`](https://github.com/N283T/zbiokit-commons) (PDB / mmCIF / BinaryCIF / gzip / FASTA / geometry / spatial grid) and [`zsasa`](https://github.com/N283T/zsasa) (Shrake-Rupley SASA for 3D TAP-style surface patch metrics).
