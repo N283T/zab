@@ -1,0 +1,22 @@
+{
+  "title": "zab",
+  "description": "<p>Pure-Zig antibody and nanobody numbering (IMGT, Chothia, Kabat, AHo), CDR/paratope/epitope annotation, ABangle/CDR-H3 geometry, and developability QC with CC0 OGRDB built-in germlines and optional runtime TSV loading.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Nagae, Tsubasa",
+      "affiliation": "Artificial Intelligence Research Center (AIRC), National Institute of Advanced Industrial Science and Technology (AIST); Graduate School of Medical Life Science, Yokohama City University",
+      "orcid": "0009-0003-2202-8741"
+    }
+  ],
+  "keywords": [
+    "antibody",
+    "nanobody",
+    "bioinformatics",
+    "structural-biology",
+    "imgt",
+    "zig"
+  ]
+}
